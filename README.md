@@ -6,23 +6,23 @@
 
 ## About me
 
-I'm Gustavo Vieira, a **Computer Engineering Student** at [UNASP-EC](https://unasp.br/).
-
-I am currently working on both curricular and extra-curricular projects, which are linked below. My focus is on solving complex problems through clean code and efficient architecture.
+I study Computer Engineering at [UNASP-EC](https://unasp.br/) and split my time between coursework and extracurricular projects. I like hard problems, and I care about clean code and sensible architecture when solving them.
 
 ## Projects
 
 ### Featured
-- [Skinner Box](https://github.com/arauj-gugs/skinnerbox) - Open-source tool for experimental psychology studies and behavior experiments.
-- [Ptable Quiz](https://github.com/arauj-gugs/ptable-quizz) - Interactive web quiz to learn the periodic table through practice.
-- [Integrative Project - 5th Semester](https://github.com/arauj-gugs/Projeto-Integrador) - Academic full-stack milestone from the 5th semester.
+- [Fila Virtual](https://github.com/arauj-gugs/Projeto-Integrador-Semestre-6) - Queue and call system for veterinary clinics, my 6th-semester integrative project.
+- [Skinner Box](https://github.com/arauj-gugs/skinnerbox) - Open-source tool for running behavior experiments in experimental psychology.
+- [Ptable Quiz](https://github.com/arauj-gugs/ptable-quizz) - Web quiz for learning the periodic table through practice.
+- [Integrative Project (5th semester)](https://github.com/arauj-gugs/Projeto-Integrador) - Full-stack project from my 5th semester.
 
 ### Other
-- [Project Manna](https://github.com/Vectron7/Project-Manna) - Team-built collaborative software project.
-- [Data Structure I](https://github.com/jeni101/Projeto-Baba) & [II](https://github.com/arauj-gugs/EstruturasDados2025.2) - Coursework focused on algorithms and data organization (I & II).
-- [Pong Copy](https://github.com/arauj-gugs/pong) - Classic Pong clone built to practice game logic and programming fundamentals.
+- [Server-Horta](https://github.com/arauj-gugs/server-horta) - Public REST API that simulates smart-garden sensor data and stores it in MongoDB Atlas.
+- [Project Manna](https://github.com/Vectron7/Project-Manna) - Software project built with a team.
+- [Data Structures I](https://github.com/jeni101/Projeto-Baba) & [II](https://github.com/arauj-gugs/EstruturasDados2025.2) - Coursework on algorithms and data organization.
+- [Pong Copy](https://github.com/arauj-gugs/pong) - Pong clone I wrote to practice game logic and programming basics.
 
-## Tech Stack
+## Tech stack
 
 ### Languages
 <div align="center">
@@ -57,7 +57,7 @@ I am currently working on both curricular and extra-curricular projects, which a
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
 </div>
 
-### Mobile & Games
+### Mobile & games
 <div align="center">
   <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white"/>
   <img alt="Unity" src="https://img.shields.io/badge/unity%20-%23000000.svg?&style=for-the-badge&logo=unity&logoColor=white"/>
@@ -70,16 +70,13 @@ I am currently working on both curricular and extra-curricular projects, which a
   <img alt="n8n" src="https://img.shields.io/badge/n8n-%23EA4B71.svg?&style=for-the-badge&logo=n8n&logoColor=white"/>
 </div>
 
-## What I Do
+## What I do
 
-- **Full-Stack Development**: I develop robust backend logic and design clean interfaces based on UI/UX principles.
-- **Mobile Development**: Currently focused on Android Studio applications, refactoring and modernizing legacy resources.
-- **Workflow Automation**: Leveraging n8n and Python to create seamless integrations between multiple systems.
-- **Code Archeology**: I enjoy cleaning, refactoring, and maintaining legacy codebases to improve performance and readability.
+Most of my work is full stack: backend logic plus interfaces designed around UI/UX principles. Right now I'm focused on Android Studio apps, refactoring and modernizing their legacy resources. I also use n8n and Python to connect different systems to each other.
 
-## Let's Connect
+I also enjoy code archeology: cleaning up and refactoring old codebases until they run faster and read better.
 
-Feel free to explore my repositories or reach out:
+## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/araujgugs/)
 - [Email](mailto:gustavofav1804@gmail.com)

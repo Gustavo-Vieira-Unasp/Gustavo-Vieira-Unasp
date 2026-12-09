@@ -1,4 +1,4 @@
-<h1 align="center">Olá, eu sou Gustavo Vieira </h1>
+<h1 align="center">Olá, eu sou Gustavo Vieira</h1>
   <h4 align="center">
     <a href="./README.md">English</a> •
     <b>Português</b>
@@ -6,23 +6,23 @@
 
 ## Sobre mim
 
-Eu sou Gustavo Vieira, um **Estudante de Engenharia da Computação** no [UNASP-EC](https://unasp.br/).
-
-Atualmente estou trabalhando em projetos curriculares e extra curriculares, linkados baixo. Meu foco é resolver problemas complexos através do clean code e arquitetura eficiente
+Estudo Engenharia da Computação no [UNASP-EC](https://unasp.br/) e divido meu tempo entre projetos curriculares e extracurriculares. Gosto de problemas difíceis e, ao resolvê-los, me preocupo com código limpo e uma arquitetura que faça sentido.
 
 ## Projetos
 
 ### Destaques
-- [Skinner Box](https://github.com/arauj-gugs/skinnerbox) - Ferramenta open-source para estudos de psicologia experimental e experimentos de comportamento.
-- [Ptable Quiz](https://github.com/arauj-gugs/ptable-quizz) - Quiz web interativo para aprender a tabela periódica na prática.
-- [Projeto Integrador - 5º Semestre](https://github.com/arauj-gugs/Projeto-Integrador) - Marco acadêmico full-stack do 5º semestre.
+- [Fila Virtual](https://github.com/arauj-gugs/Projeto-Integrador-Semestre-6) - Sistema de fila e chamada para clínicas veterinárias, meu Projeto Integrador do 6º semestre.
+- [Skinner Box](https://github.com/arauj-gugs/skinnerbox) - Ferramenta open source para conduzir experimentos de comportamento em psicologia experimental.
+- [Ptable Quiz](https://github.com/arauj-gugs/ptable-quizz) - Quiz web para aprender a tabela periódica praticando.
+- [Projeto Integrador (5º semestre)](https://github.com/arauj-gugs/Projeto-Integrador) - Projeto full-stack do meu 5º semestre.
 
 ### Outros
-- [Project Manna](https://github.com/Vectron7/Project-Manna) - Software desenvolvido em equipe de forma colaborativa.
-- [Estrutura de Dados I](https://github.com/jeni101/Projeto-Baba) & [II](https://github.com/arauj-gugs/EstruturasDados2025.2) - Trabalhos de curso focados em algoritmos e organização de dados (I e II).
-- [Pong Copy](https://github.com/arauj-gugs/pong) - Clone clássico do Pong para praticar lógica de jogos e fundamentos de programação.
+- [Server-Horta](https://github.com/arauj-gugs/server-horta) - API REST pública que simula dados de sensores de uma horta inteligente e os guarda no MongoDB Atlas.
+- [Project Manna](https://github.com/Vectron7/Project-Manna) - Software desenvolvido em equipe.
+- [Estrutura de Dados I](https://github.com/jeni101/Projeto-Baba) & [II](https://github.com/arauj-gugs/EstruturasDados2025.2) - Trabalhos da disciplina sobre algoritmos e organização de dados.
+- [Pong Copy](https://github.com/arauj-gugs/pong) - Clone do Pong que fiz para praticar lógica de jogos e fundamentos de programação.
 
-## 🛠 Tecnologias
+## Tecnologias
 
 ### Linguagens
 <div align="center">
@@ -57,7 +57,7 @@ Atualmente estou trabalhando em projetos curriculares e extra curriculares, link
   <img alt="Supabase" src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
 </div>
 
-### Mobile e Games
+### Mobile e games
 <div align="center">
   <img alt="Android Studio" src="https://img.shields.io/badge/Android%20Studio-3DDC84?style=for-the-badge&logo=android-studio&logoColor=white"/>
   <img alt="Unity" src="https://img.shields.io/badge/unity%20-%23000000.svg?&style=for-the-badge&logo=unity&logoColor=white"/>
@@ -72,14 +72,11 @@ Atualmente estou trabalhando em projetos curriculares e extra curriculares, link
 
 ## O que eu faço
 
-- **Desenvolvimento Full-Stack**: Desenvolvo lógica backend e desing limpo de interfaces baseados nos princípios de UI/UX
-- **Mobile Development**: Agora focado em uma aplicação Android Studio, refatorando e modernizando recursos legado.
-- **Automação de Workflow**: Uso de n8n e Python para criação de integrações entre múltiplos sistemas.
-- **Códigos Legado**: Experiente em limpeza, refatoramento e manutenção de códigos legado para melhorar performace e legibilidade
+A maior parte do meu trabalho é full-stack: lógica de backend e interfaces pensadas a partir de princípios de UI/UX. No momento estou focado em aplicativos no Android Studio, refatorando e modernizando seus recursos legados. Também uso n8n e Python para integrar sistemas diferentes.
 
-## Vamos conversar
+Também me divirto com código legado: limpar e refatorar uma base antiga até ela ficar mais rápida e mais fácil de ler.
 
-Sinta-se avontade para explorar meus repositórios ou entrar em contato:
+## Contato
 
 - [LinkedIn](https://www.linkedin.com/in/araujgugs/)
 - [Email](mailto:gustavofav1804@gmail.com)
